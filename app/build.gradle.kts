@@ -13,7 +13,7 @@ android {
   compileSdk = 36
 
   defaultConfig {
-    applicationId = "com.aistudio.ludopop.kvwzrm"
+    applicationId = "com.sasa200000.ludopop"
     minSdk = 24
     targetSdk = 36
     versionCode = 1
