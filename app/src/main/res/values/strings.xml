@@ -1,0 +1,158 @@
+<resources>
+    <string name="app_name">Ludo Pop</string>
+    <string name="brand_title_persian">لودو پاپ</string>
+    <string name="brand_subtitle">تاس بریز، مار بازی کن، پادشاه شو!</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_ludo">لودو</string>
+    <string name="nav_snake">مارپله</string>
+    <string name="nav_chat">چت</string>
+
+    <!-- Home Screen -->
+    <string name="btn_play">شروع بازی لودو</string>
+    <string name="btn_resume">ادامه بازی</string>
+    <string name="btn_rules">قوانین</string>
+    <string name="btn_share">اشتراک‌گذاری</string>
+    <string name="btn_rematch">دوباره بازی کن</string>
+    <string name="btn_back_home">بازگشت به منو</string>
+    <string name="btn_cancel">انصراف</string>
+    <string name="btn_exit">خروج</string>
+
+    <string name="label_mode">حالت بازی</string>
+    <string name="mode_quick">سریع (۲ مهره)</string>
+    <string name="mode_classic">کلاسیک (۴ مهره)</string>
+    <string name="label_players">تعداد بازیکنان</string>
+    <string name="players_two">۲ نفره</string>
+    <string name="players_four">۴ نفره</string>
+    <string name="label_opponent">حریف</string>
+    <string name="opponent_ai">با ربات</string>
+    <string name="opponent_local">دوستان (پاس‌ان‌پلی)</string>
+
+    <!-- Theme & Disco Settings -->
+    <string name="label_theme">انتخاب تم</string>
+    <string name="theme_orange">نارنجی</string>
+    <string name="theme_blue">آبی</string>
+    <string name="theme_black">مشکی</string>
+    <string name="theme_yellow">زرد</string>
+    <string name="theme_pink">صورتی</string>
+    <string name="label_disco">رقص نور مهره‌ها</string>
+    <string name="desc_disco">تغییر رنگ نئونی مهره‌ها هر ۱ ثانیه</string>
+
+    <string name="stat_wins">بردها</string>
+    <string name="stat_streak">برد پیاپی</string>
+    <string name="stat_captures">زدن مهره</string>
+    <string name="stat_snake_best">برد مارپله</string>
+
+    <!-- Player Names -->
+    <string name="player_orange">نارنجی</string>
+    <string name="player_pink">صورتی</string>
+    <string name="player_black">مشکی</string>
+    <string name="player_white">سفید</string>
+    <string name="tag_you">شما</string>
+    <string name="tag_bot">ربات</string>
+
+    <!-- Game Prompts -->
+    <string name="prompt_roll_dice">تاس بریز!</string>
+    <string name="prompt_select_token">یه مهره انتخاب کن</string>
+    <string name="prompt_bot_thinking">نوبت ربات...</string>
+    <string name="prompt_no_moves">حرکتی نیست، نوبت بعدی</string>
+    <string name="prompt_bonus_six">۶ آوردی! دوباره بریز</string>
+    <string name="prompt_three_sixes">سه تا ۶ پشت سر هم! سوخت</string>
+    <string name="prompt_captured">ایول! مهره‌اش رو زدی!</string>
+    <string name="prompt_finished_token">یک مهره به تاج رسید!</string>
+    <string name="prompt_extra_turn">جایزه! یک تاس دیگه</string>
+    <string name="prompt_turn_of">نوبت %1$s</string>
+
+    <!-- Popups -->
+    <string name="popup_capture">زدی! +۱۰۰</string>
+    <string name="popup_six">۶ طلایی!</string>
+    <string name="popup_goal">گل!</string>
+    <string name="popup_safe">امن!</string>
+    <string name="popup_skip">سوخت!</string>
+
+    <!-- Victory -->
+    <string name="victory_title">پادشاه لودو!</string>
+    <string name="victory_subtitle">%1$s قهرمان این دست شد</string>
+    <string name="victory_stat_turns">تعداد نوبت</string>
+    <string name="victory_stat_sixes">تعداد ۶</string>
+    <string name="victory_stat_captures">مهره زده‌شده</string>
+    <string name="share_message">من با %1$s توی بازی Ludo Pop برنده شدم! (%2$d ضربه، رکورد برد پیاپی: %3$d) تو هم می‌تونی منو ببری؟ 👑🎲</string>
+
+    <!-- Snakes and Ladders Game -->
+    <string name="snake_title">مار و پله</string>
+    <string name="snake_score">خانه فعلی</string>
+    <string name="snake_best">بردها</string>
+    <string name="snake_start">شروع مار و پله</string>
+    <string name="snake_pause">توقف</string>
+    <string name="snake_resume">ادامه</string>
+    <string name="snake_game_over">برنده شدی!</string>
+    <string name="snake_bot_won">ربات برنده شد!</string>
+    <string name="snake_new_record">برد مار و پله!</string>
+    <string name="snake_bonus_hint">از نردبان برو بالا، مراقب مارها باش!</string>
+    <string name="snake_ladder_popup">نردبان! رفتی بالا</string>
+    <string name="snake_bite_popup">ای وای! مار نیش زد</string>
+    <string name="snake_six_popup">۶ آوردی! دوباره بریز</string>
+    <string name="snake_exact_needed">برای ۱۰۰ عدد دقیق لازمه!</string>
+    <string name="snake_p1">نارنجی (شما)</string>
+    <string name="snake_p2_bot">صورتی (ربات)</string>
+    <string name="snake_p2_friend">صورتی (دوست)</string>
+    <string name="snake_share_message">من توی بازی مار و پله Ludo Pop برنده شدم! (تعداد برد: %1$d) تو هم می‌تونی؟ 🐍🪜👑</string>
+    <string name="snake_cd_up">حرکت به بالا</string>
+    <string name="snake_cd_down">حرکت به پایین</string>
+    <string name="snake_cd_left">حرکت به چپ</string>
+    <string name="snake_cd_right">حرکت به راست</string>
+
+    <!-- Friends Chat -->
+    <string name="chat_title">چت با دوستان</string>
+    <string name="chat_offline_badge">حالت محلی</string>
+    <string name="chat_notice_title">چت آنلاین غیرفعال است</string>
+    <string name="chat_notice_desc">برای ارسال و دریافت پیام آنلاین بین گوشی‌های مختلف نیاز به فعال‌سازی Firebase است. فعلاً پیام‌های شما روی همین دستگاه ذخیره می‌شود و می‌توانید مستقیم برای دوستانتان بفرستید.</string>
+    <string name="chat_input_hint">پیام یا کری‌خوانی بنویس...</string>
+    <string name="chat_send">ارسال</string>
+    <string name="chat_invite_friend">ارسال دعوت به دوستان</string>
+    <string name="chat_empty">هنوز پیامی ثبت نشده. اولین پیام را بنویس یا یک جمله آماده انتخاب کن!</string>
+    <string name="chat_quick_1">🎲 کی پایه لودوئه؟</string>
+    <string name="chat_quick_2">🐍 رکورد مارم رو بزن!</string>
+    <string name="chat_quick_3">🔥 این دست مال منه</string>
+    <string name="chat_quick_4">👑 قهرمان کیه؟</string>
+    <string name="chat_invite_text">بیا با هم Ludo Pop بازی کنیم! لودو، بازی مار نئونی و تم‌های جذاب داره 🎲🐍👑</string>
+    <string name="chat_cd_share_msg">ارسال این پیام به دوستان</string>
+    <string name="chat_cd_clear">پاک کردن پیام‌ها</string>
+
+    <!-- Exit Confirm -->
+    <string name="exit_dialog_title">خروج از بازی؟</string>
+    <string name="exit_dialog_message">اگر الان خارج شوی، پیشرفت این دست ذخیره نمی‌شود.</string>
+
+    <!-- Rules Sheet -->
+    <string name="rules_title">قوانین سریع لودو پاپ</string>
+    <string name="rule_1_title">خروج با عدد ۶</string>
+    <string name="rule_1_desc">برای خارج کردن مهره از خانه باید تاس ۶ بیاوری و یک تاس جایزه هم می‌گیری.</string>
+    <string name="rule_2_title">سه تا ۶ = سوخت!</string>
+    <string name="rule_2_desc">اگر سه‌بار پشت سر هم ۶ بیاوری، نوبتت می‌سوزد و نوبت نفر بعدی می‌شود.</string>
+    <string name="rule_3_title">زدن مهره حریف</string>
+    <string name="rule_3_desc">روی خانه غیرامن حریف فرود بیایی، مهره‌اش به خانه برمی‌گردد و یک تاس جایزه می‌گیری.</string>
+    <string name="rule_4_title">خانه‌های ستاره‌دار امن</string>
+    <string name="rule_4_desc">در خانه‌های شروع و ستاره‌دار هیچ مهره‌ای زده نمی‌شود.</string>
+    <string name="rule_5_title">رسیدن به تاج</string>
+    <string name="rule_5_desc">مهره برای ورود به تاج وسط باید دقیقاً عدد مورد نیاز را بیاورد. اولین نفری که همه مهره‌هایش برسد برنده است!</string>
+
+    <!-- Accessibility -->
+    <string name="cd_back">بازگشت</string>
+    <string name="cd_sound_toggle">تغییر وضعیت صدا</string>
+    <string name="cd_haptics_toggle">تغییر وضعیت لرزش</string>
+    <string name="cd_rules">نمایش قوانین</string>
+    <string name="cd_dice">تاس بازی، عدد فعلی %1$d</string>
+    <string name="cd_hero_banner">تصویر مهره‌های بازی لودو پاپ</string>
+    <string name="cd_reaction">واکنش %1$s</string>
+    <string name="cd_disco_toggle">تغییر حالت رقص نور مهره‌ها</string>
+
+    <!-- Emoji Picker -->
+    <string name="emoji_picker_title">انتخاب ایموجی</string>
+    <string name="emoji_custom_hint">یا هر ایموجی دلخواه از کیبورد بزن...</string>
+    <string name="emoji_cat_smileys">صورتک</string>
+    <string name="emoji_cat_games">بازی</string>
+    <string name="emoji_cat_hearts">قلب و انرژی</string>
+    <string name="emoji_cat_hands">دست و نماد</string>
+    <string name="emoji_cat_party">جشن</string>
+    <string name="cd_open_emoji_picker">باز کردن همه ایموجی‌ها</string>
+</resources>
